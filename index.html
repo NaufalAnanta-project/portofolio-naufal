@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="id" class="scroll-smooth bg-[#090D16]">
+<html lang="id" class="dark scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Naufal Malik Ananta — Portofolio</title>
+    <title>Naufal Malik Ananta — Portfolio</title>
     <meta
       name="description"
       content="Portofolio pribadi Naufal Malik Ananta — Mahasiswa D3 Teknik Telekomunikasi Politeknik Negeri Malang | Enthusiast Teknologi Informasi & Logistik."
@@ -14,10 +14,21 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('portfolio-theme') || 'dark';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body class="bg-[#090D16] text-slate-100 antialiased selection:bg-[#2563EB]/30 selection:text-cyan-200">
+  <body class="bg-slate-50 text-slate-900 antialiased transition-colors duration-300 dark:bg-[#090D16] dark:text-slate-100 selection:bg-[#2563EB]/30 selection:text-cyan-900 dark:selection:text-cyan-200">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
-
