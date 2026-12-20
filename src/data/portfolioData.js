@@ -322,7 +322,7 @@ export const CONTENT = {
       demoLabel: 'Lihat Demo',
       repoLabel: 'Kode Sumber',
       inProgressLabel: 'Dalam Proses',
-      inProgressCaptureText: 'Dokumentasi & capture projek masih dalam tahap pengerjaan',
+      inProgressCaptureText: 'Projek masih dalam tahap pengerjaan',
       items: [
         {
           id: 'lora-smart-irrigation',
