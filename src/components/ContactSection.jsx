@@ -215,9 +215,6 @@ export default function ContactSection() {
                     {L.formSubtitle}
                   </p>
                 </div>
-                <span className="hidden rounded-full border border-slate-200 bg-slate-100 px-3 py-1 font-mono text-[11px] text-cyan-700 dark:border-slate-700/80 dark:bg-[#090D16] dark:text-cyan-400 sm:inline-flex">
-                  {L.formBadge}
-                </span>
               </div>
 
               {submitted ? (

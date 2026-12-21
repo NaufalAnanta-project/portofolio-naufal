@@ -179,7 +179,7 @@ export const CONTENT = {
       skills: [
         {
           id: 'skill-1',
-          title: 'Dasar Framework (Laravel, .NET)',
+          title: 'Dasar Framework',
           category: 'Teknis',
           icon: 'Code2',
           tag: 'Web Development',
@@ -280,7 +280,7 @@ export const CONTENT = {
       certifications: [
         {
           id: 'alamtri-2026',
-          title: 'Alamtri Student Program 2026',
+          title: 'Alamtri Student Program',
           issuer: 'Program Pengembangan Mahasiswa',
           description:
             'Partisipasi dan pencapaian dalam program pengembangan talenta mahasiswa untuk kesiapan industri dan kompetensi profesional.',
@@ -444,7 +444,6 @@ export const CONTENT = {
         sendEmail: 'Kirim Email',
         formTitle: 'Kirim Pesan Cepat',
         formSubtitle: 'Isi formulir ini lalu kirim langsung melalui email atau WhatsApp.',
-        formBadge: 'Responsif & Interaktif',
         nameLabel: 'Nama Lengkap',
         namePlaceholder: 'Contoh: Budi Santoso',
         emailLabel: 'Alamat Email',
@@ -482,24 +481,22 @@ export const CONTENT = {
     navCta: 'Contact Me',
     hero: {
       availabilityBadge: 'Open to Opportunities & Collaboration',
-      tagline: 'D-III Telecommunication Engineering Student | IT & Logistics Enthusiast',
       aboutLabel: 'About Me',
       aboutMe:
         'D-III Telecommunication Engineering student at Politeknik Negeri Malang with hands-on experience in web information systems, IoT engineering, wireless networking, and SAP-based logistics operations. Skilled in building web applications with ASP.NET Core, React, Laravel, and Node.js, developing collaborative ESP32 and ESP8266 prototypes, and supporting warehouse workflows under strict SOP and K3 safety standards. Complemented by AI literacy, strong attention to detail, and visual content production.',
       ctaExperience: 'View Experience',
       ctaContact: 'Contact Me',
-      locationShort: 'Probolinggo & Malang, East Java',
+      locationShort: 'Probolinggo, East Java',
       summaryTitle: 'Profile Summary',
       quickFacts: [
         { label: 'Study Program', value: 'D-III Telecommunication Eng.' },
         { label: 'GPA / Graduation', value: '3.65 • Est. Q3 2027' },
-        { label: 'Focus Areas', value: 'Info Systems & SAP Logistics' },
+        { label: 'Focus Areas', value: 'Information Systems & Logistics' },
       ],
     },
     educationSection: {
       eyebrow: '01 // Academic Background',
       title: 'Education',
-      subtitle: 'Formal educational journey from primary school through vocational higher education.',
       items: [
         {
           id: 'polinema',
@@ -626,13 +623,11 @@ export const CONTENT = {
     skillsSection: {
       eyebrow: '03 // Competencies & Credentials',
       title: 'Skills & Certifications',
-      subtitle:
-        'Capabilities spanning web frameworks, AI literacy, SAP warehouse operations, and team communication.',
       certTitle: 'Certifications List',
       skills: [
         {
           id: 'skill-1',
-          title: 'Basics Frameworks (Laravel, .NET)',
+          title: 'Basics Frameworks',
           category: 'Technical',
           icon: 'Code2',
           tag: 'Web Development',
@@ -641,7 +636,7 @@ export const CONTENT = {
         },
         {
           id: 'skill-11',
-          title: 'Real-Time Backend & Databases (Node.js, MySQL, PostgreSQL)',
+          title: 'Real-Time Backend & Databases',
           category: 'Technical',
           icon: 'Database',
           tag: 'Server & Database',
@@ -650,7 +645,7 @@ export const CONTENT = {
         },
         {
           id: 'skill-9',
-          title: 'IoT & Embedded Systems (ESP32, ESP8266)',
+          title: 'IoT & Embedded Systems',
           category: 'Technical',
           icon: 'Cpu',
           tag: 'Hardware & Automation',
@@ -722,7 +717,7 @@ export const CONTENT = {
         },
         {
           id: 'skill-8',
-          title: 'Video Editing & Visual Design (CapCut, Premiere Pro, Canva, PicsArt)',
+          title: 'Video Editing & Visual Design',
           category: 'Creative',
           icon: 'Video',
           tag: 'Multimedia & Creativity',
@@ -733,9 +728,8 @@ export const CONTENT = {
       certifications: [
         {
           id: 'alamtri-2026',
-          title: 'Alamtri Student Program 2026',
+          title: 'Alamtri Student Program',
           issuer: 'Student Talent Development Program',
-          year: '2026',
           description:
             'Selected participant in a student talent development program focused on industry readiness and professional competencies.',
         },
@@ -743,7 +737,6 @@ export const CONTENT = {
           id: 'k3-industri',
           title: 'General K3 in Industry',
           issuer: 'Occupational Health & Safety',
-          year: 'Verified',
           description:
             'Understanding and implementation of Occupational Health & Safety (K3) standards and SOP compliance in industrial environments.',
         },
@@ -751,9 +744,15 @@ export const CONTENT = {
           id: 'ldk',
           title: 'Basic Leadership Training',
           issuer: 'Leadership & Organization Certification',
-          year: 'Verified',
           description:
             'Training in leadership character development, organizational management, decision-making, and teamwork.',
+        },
+        {
+          id: 'volunteer',
+          title: 'Student Case Competition',
+          issuer: 'Competition Participant Certification',
+          description:
+            'Participated in a Case Study Competition: Tourism Industry Development in the Labuan Bajo Region.',
         },
         {
           id: 'php-mysql',
@@ -767,9 +766,6 @@ export const CONTENT = {
     projectsSection: {
       eyebrow: '04 // Works & Implementation',
       title: 'Projects',
-      subtitle:
-        'Practical implementation of information systems development and web engineering skills.',
-      previewLabel: 'Application Screenshot',
       zoomLabel: 'Click to enlarge',
       demoLabel: 'Live Demo',
       repoLabel: 'Source Code',
@@ -886,8 +882,6 @@ export const CONTENT = {
     contactSection: {
       eyebrow: '05 // Get In Touch',
       title: 'Contact & Collaboration',
-      subtitle:
-        'Feel free to reach out via WhatsApp, email, or the interactive message form below.',
       labels: {
         location: 'Location',
         phone: 'Phone / WhatsApp',
@@ -898,7 +892,6 @@ export const CONTENT = {
         sendEmail: 'Send Email',
         formTitle: 'Send a Quick Message',
         formSubtitle: 'Fill out this form and send it directly via email or WhatsApp.',
-        formBadge: 'Responsive & Interactive',
         nameLabel: 'Full Name',
         namePlaceholder: 'e.g. John Doe',
         emailLabel: 'Email Address',
